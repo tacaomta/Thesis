@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.15)  30 NOV 2026 15:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.15)  2 DEC 2026 10:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1202,7 +1202,7 @@ e information-preserving
 [11]
 
 [12]
-Overfull \hbox (34.13637pt too wide) in paragraph at lines 84--84
+Overfull \hbox (34.13637pt too wide) in paragraph at lines 86--86
  [][] [][][]\T1/ppl/m/n/12 Algorithm for Syn-thetic Dataset Gen-er-a-tion Based
  on the Barabási^^UAlbert 
  []
@@ -1423,7 +1423,7 @@ Overfull \hbox (2.34724pt too wide) in paragraph at lines 146--147
  a bi-o-log-i-cally in-formed
  []
 
-<Figures/chapter2_framework1.png, id=868, 811.03pt x 526.96875pt>
+<Figures/chapter2_framework1.png, id=878, 811.03pt x 526.96875pt>
 File: Figures/chapter2_framework1.png Graphic file (type png)
 <use Figures/chapter2_framework1.png>
 Package pdftex.def Info: Figures/chapter2_framework1.png  used on input line 15
@@ -1446,7 +1446,7 @@ LaTeX Font Info:    Font shape `U/msb/m/n' will be
 [12]
 
 [13 <./Figures/chapter2_framework1.png>]
-<Figures/chapter2_discretization.png, id=890, 963.6pt x 542.025pt>
+<Figures/chapter2_discretization.png, id=900, 963.6pt x 542.025pt>
 File: Figures/chapter2_discretization.png Graphic file (type png)
 <use Figures/chapter2_discretization.png>
 Package pdftex.def Info: Figures/chapter2_discretization.png  used on input lin
@@ -1455,12 +1455,12 @@ e 182.
 
 
 [14{c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
-<Figures/chapter2_mifs.png, id=904, 581.67313pt x 766.36313pt>
+<Figures/chapter2_mifs.png, id=914, 581.67313pt x 766.36313pt>
 File: Figures/chapter2_mifs.png Graphic file (type png)
 <use Figures/chapter2_mifs.png>
 Package pdftex.def Info: Figures/chapter2_mifs.png  used on input line 211.
 (pdftex.def)             Requested size: 426.79137pt x 562.31711pt.
-<Figures/chapter2_swap.png, id=905, 675.02188pt x 870.25125pt>
+<Figures/chapter2_swap.png, id=915, 675.02188pt x 870.25125pt>
 File: Figures/chapter2_swap.png Graphic file (type png)
 <use Figures/chapter2_swap.png>
 Package pdftex.def Info: Figures/chapter2_swap.png  used on input line 221.
@@ -1475,94 +1475,116 @@ Overfull \hbox (17.31322pt too wide) in paragraph at lines 247--264
 
 
 [16]
-<Figures/chapter2_case1_dynamics_performance.pdf, id=921, 844.65562pt x 596.980
+<Figures/chapter2_case1_dynamics_performance.pdf, id=931, 844.65562pt x 596.980
 32pt>
 File: Figures/chapter2_case1_dynamics_performance.pdf Graphic file (type pdf)
 <use Figures/chapter2_case1_dynamics_performance.pdf>
 Package pdftex.def Info: Figures/chapter2_case1_dynamics_performance.pdf  used 
 on input line 275.
 (pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
-<Figures/chapter2_case1_incoming_links.pdf, id=922, 844.65562pt x 596.98032pt>
+<Figures/chapter2_case1_incoming_links.pdf, id=932, 844.65562pt x 596.98032pt>
 File: Figures/chapter2_case1_incoming_links.pdf Graphic file (type pdf)
 <use Figures/chapter2_case1_incoming_links.pdf>
 Package pdftex.def Info: Figures/chapter2_case1_incoming_links.pdf  used on inp
 ut line 283.
 (pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
-<Figures/chapter2_propotion.pdf, id=929, 844.65562pt x 596.98032pt>
-File: Figures/chapter2_propotion.pdf Graphic file (type pdf)
-<use Figures/chapter2_propotion.pdf>
-Package pdftex.def Info: Figures/chapter2_propotion.pdf  used on input line 308
-.
-(pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
 
 
 [17]
-<Figures/chapter2_structure_accuracy.png, id=940, 416.9979pt x 257.2812pt>
+<Figures/chapter2_propotion.pdf, id=946, 844.65562pt x 596.98032pt>
+File: Figures/chapter2_propotion.pdf Graphic file (type pdf)
+<use Figures/chapter2_propotion.pdf>
+Package pdftex.def Info: Figures/chapter2_propotion.pdf  used on input line 315
+.
+(pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
+<Figures/chapter2_structure_accuracy.png, id=948, 416.9979pt x 257.2812pt>
 File: Figures/chapter2_structure_accuracy.png Graphic file (type png)
 <use Figures/chapter2_structure_accuracy.png>
 Package pdftex.def Info: Figures/chapter2_structure_accuracy.png  used on input
- line 324.
+ line 331.
 (pdftex.def)             Requested size: 426.79137pt x 263.33806pt.
-<Figures/chapter2_dynamic_accuracy.pdf, id=942, 844.65562pt x 596.98032pt>
+
+
+[18]
+<Figures/chapter2_dynamic_accuracy.pdf, id=956, 844.65562pt x 596.98032pt>
 File: Figures/chapter2_dynamic_accuracy.pdf Graphic file (type pdf)
 <use Figures/chapter2_dynamic_accuracy.pdf>
 Package pdftex.def Info: Figures/chapter2_dynamic_accuracy.pdf  used on input l
-ine 349.
+ine 356.
 (pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
 
-Underfull \hbox (badness 5217) in paragraph at lines 351--351
+Underfull \hbox (badness 5217) in paragraph at lines 358--358
  []\T1/ppl/m/sc/10.95 Figure 2.9: |\T1/ppl/m/n/10.95 Dy-nam-i-cal per-for-mance
  on the ran-dom real- 
  []
 
 
-Underfull \hbox (badness 4556) in paragraph at lines 351--351
+Underfull \hbox (badness 4556) in paragraph at lines 358--358
  \T1/ppl/m/n/10.95 valued net-works. Four size groups of net-works ($\OMS/zplm/
 m/n/10.95 j\OML/zplm/m/it/10.95 V\OMS/zplm/m/n/10.95 j \OT1/zplm/m/n/10.95 = 
  []
 
-
-
-[18]
-<Figures/chapter2_running_time.pdf, id=948, 844.65562pt x 596.98032pt>
+<Figures/chapter2_running_time.pdf, id=958, 844.65562pt x 596.98032pt>
 File: Figures/chapter2_running_time.pdf Graphic file (type pdf)
 <use Figures/chapter2_running_time.pdf>
 Package pdftex.def Info: Figures/chapter2_running_time.pdf  used on input line 
-377.
+384.
 (pdftex.def)             Requested size: 426.79137pt x 301.6503pt.
 
+Overfull \hbox (1.65105pt too wide) in paragraph at lines 393--394
+\T1/ppl/m/n/12 The ex-per-i-men-tal re-sults demon-strate that MIDNI over-comes
+ sev-eral crit-i-cal com-
+ []
 
-[19])
 
-[20]
+Overfull \hbox (4.88821pt too wide) in paragraph at lines 397--398
+[]\T1/ppl/m/n/12 Second, MIDNI mit-i-gates the pair-wise de-pen-dency lim-i-ta-
+tion in-her-ent in many
+ []
 
-[21 <./Figures/chapter2_mifs.png>]
 
-[22 <./Figures/chapter2_swap.png>]
+Overfull \hbox (6.7153pt too wide) in paragraph at lines 397--398
+\T1/ppl/m/n/12 in-for-ma-tion the-o-retic ap-proaches. Bi-vari-ate mu-tual in-f
+or-ma-tion met-rics fre-quently
+ []
 
-[23 <./Figures/chapter2_case1_dynamics_performance.pdf>]
 
-[24 <./Figures/chapter2_case1_incoming_links.pdf>]
 
-[25 <./Figures/chapter2_propotion.pdf>]
+[19]
 
-[26 <./Figures/chapter2_structure_accuracy.png>]
+[20])
 
-[27 <./Figures/chapter2_dynamic_accuracy.pdf>]
+[21]
 
-[28 <./Figures/chapter2_running_time.pdf>]
+[22 <./Figures/chapter2_mifs.png>]
+
+[23 <./Figures/chapter2_swap.png>]
+
+[24 <./Figures/chapter2_case1_dynamics_performance.pdf>]
+
+[25 <./Figures/chapter2_case1_incoming_links.pdf>]
+
+[26 <./Figures/chapter2_propotion.pdf>]
+
+[27 <./Figures/chapter2_structure_accuracy.png>]
+
+[28 <./Figures/chapter2_dynamic_accuracy.pdf>]
+
+[29 <./Figures/chapter2_running_time.pdf>]
 \openout2 = `Chapters/Chapter3.aux'.
 
  (./Chapters/Chapter3.tex
-Chapter 3.
 
-
-[29
+[30
 
 
 
 
 ]
+Chapter 3.
+
+
+[31]
 Overfull \hbox (0.14836pt too wide) in paragraph at lines 27--28
 []\T1/ppl/m/n/12 Overall, this work demon-strates that re-fram-ing GRN in-fer-e
 nce through a prin-
@@ -1576,9 +1598,9 @@ sponses to en-vi-ron-men-tal stim-
 
 
 
-[30]
+[32]
 
-[31]
+[33]
 Overfull \hbox (3.85892pt too wide) in paragraph at lines 48--49
 \T1/ppl/m/n/12 all ac-tual pos-i-tives) across var-i-ous clas-si-fi-ca-tion thr
 esh-olds. Un-like the ROC curve,
@@ -1586,17 +1608,17 @@ esh-olds. Un-like the ROC curve,
 
 
 
-[32]
+[34]
 LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 
 65.
  (c:/texlive/2025/texmf-dist/tex/latex/psnfss/ufplmbb.fd
 File: ufplmbb.fd 2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
 )
 
-[33]
+[35]
 
-[34]
-<Figures/chapter3_structure.png, id=1074, 963.6pt x 542.025pt>
+[36]
+<Figures/chapter3_structure.png, id=1092, 963.6pt x 542.025pt>
 File: Figures/chapter3_structure.png Graphic file (type png)
 <use Figures/chapter3_structure.png>
 Package pdftex.def Info: Figures/chapter3_structure.png  used on input line 87.
@@ -1615,9 +1637,9 @@ l.136 \botrule
 ? 
 
 
-[35 <./Figures/chapter3_structure.png>]
+[37 <./Figures/chapter3_structure.png>]
 
-[36]
+[38]
 Overfull \hbox (6.69371pt too wide) in paragraph at lines 155--156
 []|[]|  
  []
@@ -1650,9 +1672,9 @@ l.168 \botrule
 ? 
 
 
-[37]
+[39]
 
-[38]
+[40]
 Overfull \hbox (6.69371pt too wide) in paragraph at lines 193--194
 []|[]|  
  []
@@ -1683,7 +1705,7 @@ Overfull \hbox (4.36642pt too wide) in paragraph at lines 205--206
 l.206 \botrule
               
 ? 
-<Figures/chapter3_toys_single_size.png, id=1099, 578.16pt x 867.24pt>
+<Figures/chapter3_toys_single_size.png, id=1119, 578.16pt x 867.24pt>
 File: Figures/chapter3_toys_single_size.png Graphic file (type png)
 <use Figures/chapter3_toys_single_size.png>
 Package pdftex.def Info: Figures/chapter3_toys_single_size.png  used on input l
@@ -1692,7 +1714,7 @@ ine 212.
 
 LaTeX Warning: Float too large for page by 29.03291pt on input line 215.
 
-<Figures/chapter3_gwn_3.png, id=1100, 578.16pt x 867.24pt>
+<Figures/chapter3_gwn_3.png, id=1120, 578.16pt x 867.24pt>
 File: Figures/chapter3_gwn_3.png Graphic file (type png)
 <use Figures/chapter3_gwn_3.png>
 Package pdftex.def Info: Figures/chapter3_gwn_3.png  used on input line 219.
@@ -1700,7 +1722,7 @@ Package pdftex.def Info: Figures/chapter3_gwn_3.png  used on input line 219.
 
 LaTeX Warning: Float too large for page by 29.03291pt on input line 222.
 
-<Figures/chapter3_gwn_training_size.png, id=1101, 578.16pt x 722.7pt>
+<Figures/chapter3_gwn_training_size.png, id=1121, 578.16pt x 722.7pt>
 File: Figures/chapter3_gwn_training_size.png Graphic file (type png)
 <use Figures/chapter3_gwn_training_size.png>
 Package pdftex.def Info: Figures/chapter3_gwn_training_size.png  used on input 
@@ -1709,7 +1731,7 @@ line 228.
 
 LaTeX Warning: Float too large for page by 58.33527pt on input line 232.
 
-<Figures/chapter3_running_time.png, id=1102, 578.16pt x 867.24pt>
+<Figures/chapter3_running_time.png, id=1122, 578.16pt x 867.24pt>
 File: Figures/chapter3_running_time.png Graphic file (type png)
 <use Figures/chapter3_running_time.png>
 Package pdftex.def Info: Figures/chapter3_running_time.png  used on input line 
@@ -1720,24 +1742,24 @@ LaTeX Warning: Float too large for page by 56.23293pt on input line 239.
 
 
 
-[39]
-
-[40])
-
 [41]
 
-[42 <./Figures/chapter3_toys_single_size.png>]
+[42])
 
-[43 <./Figures/chapter3_gwn_3.png>]
+[43]
 
-[44 <./Figures/chapter3_gwn_training_size.png>]
+[44 <./Figures/chapter3_toys_single_size.png>]
 
-[45 <./Figures/chapter3_running_time.png>]
+[45 <./Figures/chapter3_gwn_3.png>]
+
+[46 <./Figures/chapter3_gwn_training_size.png>]
+
+[47 <./Figures/chapter3_running_time.png>]
 \openout2 = `Chapters/Chapter4.aux'.
 
  (./Chapters/Chapter4.tex
 
-[46
+[48
 
 
 
@@ -1745,11 +1767,11 @@ LaTeX Warning: Float too large for page by 56.23293pt on input line 239.
 ]
 Chapter 4.
 
-LaTeX Warning: Citation 'HuynhThu2010' on page 47 undefined on input line 25.
+LaTeX Warning: Citation 'HuynhThu2010' on page 49 undefined on input line 25.
 
 
 
-[47]
+[49]
 Overfull \hbox (20.213pt too wide) in paragraph at lines 27--28
 []\T1/ppl/m/n/12 In this study, we pro-pose a net-work in-fer-ence ap-proach in
 -volv-ing an autoencoder-
@@ -1757,12 +1779,12 @@ Overfull \hbox (20.213pt too wide) in paragraph at lines 27--28
 
 
 
-[48]
-
-[49]
-
 [50]
-<Figures/chapter4_framework_v9.png, id=1273, 713.3049pt x 480.1137pt>
+
+[51]
+
+[52]
+<Figures/chapter4_framework_v9.png, id=1292, 713.3049pt x 480.1137pt>
 File: Figures/chapter4_framework_v9.png Graphic file (type png)
 <use Figures/chapter4_framework_v9.png>
 Package pdftex.def Info: Figures/chapter4_framework_v9.png  used on input line 
@@ -1775,23 +1797,23 @@ Overfull \hbox (11.99998pt too wide) in paragraph at lines 65--81
 
 
 
-[51 <./Figures/chapter4_framework_v9.png>]
+[53 <./Figures/chapter4_framework_v9.png>]
 Overfull \hbox (7.7344pt too wide) in paragraph at lines 86--98
 [][]
  []
 
 
 
-[52]
+[54]
 
-[53]
-<Figures/chapter4_triple_performance.png, id=1304, 1300.86pt x 722.7pt>
+[55]
+<Figures/chapter4_triple_performance.png, id=1322, 1300.86pt x 722.7pt>
 File: Figures/chapter4_triple_performance.png Graphic file (type png)
 <use Figures/chapter4_triple_performance.png>
 Package pdftex.def Info: Figures/chapter4_triple_performance.png  used on input
  line 115.
 (pdftex.def)             Requested size: 426.79137pt x 237.10226pt.
-<Figures/chapter4_bool_performance.png, id=1305, 1300.86pt x 722.7pt>
+<Figures/chapter4_bool_performance.png, id=1323, 1300.86pt x 722.7pt>
 File: Figures/chapter4_bool_performance.png Graphic file (type png)
 <use Figures/chapter4_bool_performance.png>
 Package pdftex.def Info: Figures/chapter4_bool_performance.png  used on input l
@@ -1799,16 +1821,16 @@ ine 125.
 (pdftex.def)             Requested size: 426.79137pt x 237.10226pt.
 
 
-[54]
+[56]
 
-[55 <./Figures/chapter4_triple_performance.png>]
-<Figures/chapter4_triple_dynamics.png, id=1328, 1300.86pt x 505.89pt>
+[57 <./Figures/chapter4_triple_performance.png>]
+<Figures/chapter4_triple_dynamics.png, id=1347, 1300.86pt x 505.89pt>
 File: Figures/chapter4_triple_dynamics.png Graphic file (type png)
 <use Figures/chapter4_triple_dynamics.png>
 Package pdftex.def Info: Figures/chapter4_triple_dynamics.png  used on input li
 ne 139.
 (pdftex.def)             Requested size: 426.79137pt x 165.97157pt.
-<Figures/chapter4_bool_dynamics.png, id=1329, 1300.86pt x 505.89pt>
+<Figures/chapter4_bool_dynamics.png, id=1348, 1300.86pt x 505.89pt>
 File: Figures/chapter4_bool_dynamics.png Graphic file (type png)
 <use Figures/chapter4_bool_dynamics.png>
 Package pdftex.def Info: Figures/chapter4_bool_dynamics.png  used on input line
@@ -1816,8 +1838,8 @@ Package pdftex.def Info: Figures/chapter4_bool_dynamics.png  used on input line
 (pdftex.def)             Requested size: 426.79137pt x 165.97157pt.
 
 
-[56 <./Figures/chapter4_bool_performance.png>]
-<Figures/chapter4_networks_distance_v2.png, id=1338, 1300.86pt x 650.43pt>
+[58 <./Figures/chapter4_bool_performance.png>]
+<Figures/chapter4_networks_distance_v2.png, id=1357, 1300.86pt x 650.43pt>
 File: Figures/chapter4_networks_distance_v2.png Graphic file (type png)
 <use Figures/chapter4_networks_distance_v2.png>
 Package pdftex.def Info: Figures/chapter4_networks_distance_v2.png  used on inp
@@ -1825,16 +1847,16 @@ ut line 160.
 (pdftex.def)             Requested size: 426.79137pt x 213.39204pt.
 
 
-[57 <./Figures/chapter4_triple_dynamics.png>])
+[59 <./Figures/chapter4_triple_dynamics.png>])
 
-[58 <./Figures/chapter4_bool_dynamics.png>]
+[60 <./Figures/chapter4_bool_dynamics.png>]
 
-[59 <./Figures/chapter4_networks_distance_v2.png>]
+[61 <./Figures/chapter4_networks_distance_v2.png>]
 \openout2 = `Chapters/Chapter5.aux'.
 
  (./Chapters/Chapter5.tex
 
-[60
+[62
 
 
 
@@ -1843,20 +1865,20 @@ ut line 160.
 Chapter 5.
 
 
-[61]
+[63]
 Overfull \hbox (4.75632pt too wide) in paragraph at lines 31--31
 []\T1/ppl/b/n/17.28 Cross-Method Dis-cus-sion and In-te-gra-tion of Find-
  []
 
 
 
-[62]
-
-[63]
-
 [64]
 
 [65]
+
+[66]
+
+[67]
 Overfull \hbox (3.82364pt too wide) in paragraph at lines 69--70
 \T1/ppl/m/n/12 proaches pro-posed in this the-sis, pri-mar-ily fo-cus on sta-ti
 s-ti-cal de-pen-den-cies rather
@@ -1870,7 +1892,7 @@ tly con-nected through
 
 
 
-[66]
+[68]
 Overfull \hbox (5.009pt too wide) in paragraph at lines 78--79
 []\T1/ppl/m/n/12 Extensive ex-per-i-ments on bench-mark datasets showed that th
 e pro-posed meth-
@@ -1878,9 +1900,9 @@ e pro-posed meth-
 
 
 
-[67])
+[69])
 
-[68]
+[70]
 \openout2 = `Appendices/AppendixB.aux'.
 
  (./Appendices/AppendixB.tex
@@ -1924,28 +1946,28 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
-[69
+[71
 
 
 
 
 ]
 
-[70]
-
-[71]
-
 [72]
+
+[73]
+
+[74]
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 )
 
-[73
+[75
 
 ]
 
-[74]
+[76]
 \openout2 = `Appendices/AppendixC.aux'.
 
  (./Appendices/AppendixC.tex
@@ -1968,18 +1990,18 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 )
 
-[75
+[77
 
 
 
 
 ]
 
-[76]
+[78]
 
-[77]
+[79]
 
-[78
+[80
 
 
 
@@ -2004,7 +2026,7 @@ al-ing in Ran-dom Net-works^^Q.
 
 
 
-[79]
+[81]
 Overfull \hbox (16.76634pt too wide) in paragraph at lines 321--321
 \T1/ppl/m/n/12 scrip-tomic ma-chin-ery us-ing an au-toen-coder model^^Q. In: \T
 1/ppl/m/it/12 BMC Bioin-form. \T1/ppl/m/n/12 17.Suppl.
@@ -2018,7 +2040,7 @@ and Val-i-da-tion of Es-cherichia
 
 
 
-[80]
+[82]
 Overfull \hbox (3.36661pt too wide) in paragraph at lines 321--321
 \T1/ppl/m/it/12 IEEE In-ter-na-tional Con-fer-ence on Acous-tics, Speech and Si
 g-nal Pro-cess-ing (ICASSP)\T1/ppl/m/n/12 .
@@ -2032,7 +2054,7 @@ Overfull \hbox (6.64302pt too wide) in paragraph at lines 321--321
 
 
 
-[81]
+[83]
 Overfull \hbox (21.94081pt too wide) in paragraph at lines 321--321
 \T1/ppl/m/n/12 gene reg-u-la-tory net-works from time-series data^^Q. In: \T1/p
 pl/m/it/12 Bioin-for-mat-ics \T1/ppl/m/n/12 23.21, pp. 2924^^U
@@ -2046,7 +2068,7 @@ ayesian net-work anal-
 
 
 
-[82]
+[84]
 Overfull \hbox (6.44652pt too wide) in paragraph at lines 321--321
 [][]\T1/ppl/m/n/12 Schaffter, T., D. Mar-bach, and D. Flo-re-ano (2011). ^^P  G
 eneNetWeaver: In sil-ico bench-
@@ -2061,7 +2083,7 @@ doi . org / 10 . 1093 / bioinformatics /
 
 
 
-[83]
+[85]
 Overfull \hbox (14.79102pt too wide) in paragraph at lines 321--321
 [][]\T1/ppl/m/n/12 Wilczy«ski, Bartek and Nor-bert Do-jer (2009). ^^P  BN-Finde
 r: Ex-act and Ef-fi-cient Method
@@ -2069,9 +2091,9 @@ r: Ex-act and Ef-fi-cient Method
 
 
 
-[84]
+[86]
 
-[85] (./main.aux (./Chapters/Chapter1.aux) (./Chapters/Chapter2.aux)
+[87] (./main.aux (./Chapters/Chapter1.aux) (./Chapters/Chapter2.aux)
 (./Chapters/Chapter3.aux) (./Chapters/Chapter4.aux) (./Chapters/Chapter5.aux)
 (./Appendices/AppendixB.aux) (./Appendices/AppendixC.aux))
  ***********
@@ -2079,19 +2101,19 @@ LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: F9851D0362DF036EFF46FE3BFCD7734B;18547.
+(rerunfilecheck)             Checksum: 21A9823A67B1C1B2BA3D12BADC93471C;19014.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33931 strings out of 467747
- 727451 string characters out of 5431116
- 1695351 words of memory out of 5000000
- 61802 multiletter control sequences out of 15000+600000
+ 33937 strings out of 467747
+ 727518 string characters out of 5431116
+ 1695378 words of memory out of 5000000
+ 61804 multiletter control sequences out of 15000+600000
  710438 words of font info for 202 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 96i,20n,94p,2937b,2880s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 96i,21n,94p,2937b,2903s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/tex
 live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2025/texmf-dis
@@ -2104,10 +2126,10 @@ exmf-dist/fonts/type1/urw/palatino/uplbi8a.pfb><c:/texlive/2025/texmf-dist/font
 s/type1/urw/palatino/uplr8a.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/pal
 atino/uplr8a.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/palatino/uplri8a.p
 fb>
-Output written on main.pdf (107 pages, 5339826 bytes).
+Output written on main.pdf (109 pages, 5342659 bytes).
 PDF statistics:
- 1703 PDF objects out of 1728 (max. 8388607)
- 1508 compressed objects within 16 object streams
- 337 named destinations out of 1000 (max. 500000)
- 802 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1723 PDF objects out of 1728 (max. 8388607)
+ 1526 compressed objects within 16 object streams
+ 341 named destinations out of 1000 (max. 500000)
+ 818 words of extra memory for PDF output out of 10000 (max. 10000000)
 

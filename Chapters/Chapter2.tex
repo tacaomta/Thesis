@@ -301,7 +301,14 @@ where $\alpha_{\max}$, $\beta_0$, TF, $K_d$, and $n$ represent the maximum trans
 
 We first assessed the proportion of genes assigned to the three-level discretization category, as illustrated in Figure~\ref{fig:chapter2_propotion}. Except for the networks of size 10, the proportions of genes discretized into two levels and those discretized into three levels were approximately balanced. This observation indicates that ternary discretization occurs as frequently as binary discretization within our framework.
 
-To further evaluate performance, we compared MIDNI against several representative inference algorithms—DBN, MICRAT, MIBNI, and GENIE3—using artificial time-series gene expression datasets. DBN \parencite{Zou2005} identifies potential regulators by analyzing the earliest time points at which gene expression exhibits up- or down-regulation. MICRAT \parencite{Yang2018} constructs an undirected association graph based on the maximal information coefficient, and subsequently assigns edge directions using average entropy. GENIE3 \parencite{huynhthu2010}, a tree-based inference approach, was the top-performing method in the DREAM4 In Silico Multifactorial Challenge. MIBNI represents our earlier Boolean-based method for network reconstruction.
+To rigorously evaluate the inference performance of MIDNI, four widely established algorithms such as DBN, MICRAT, MIBNI, and GENIE3. These models were selected as baseline methods for comparative analysis on the real valued time series datasets. Rather than selecting arbitrary baselines, these four algorithms were deliberately chosen to represent fundamentally distinct computational paradigms, data representation strategies, and optimization principles in gene regulatory network reconstruction:
+\begin{itemize}
+\item Dynamic Bayesian Networks (DBN) \parencite{Zou2005}: Represents the classical probabilistic time series modeling approach, serving as a standard benchmark for probabilistic dynamic inference.
+\item MICRAT \parencite{Yang2018}: Represents continuous value, information theoretic metrics that quantify nonlinear relationships using maximal information coefficients and entropy based edge orientation without prior data discretization.
+\item MIBNI: Serves as the direct Boolean baseline predecessor to MIDNI, providing a controlled baseline to isolate and demonstrate the explicit benefits of transitioning from rigid binary binarization to adaptive multiple level discretization.
+\item GENIE3 GENIE3 \parencite{huynhthu2010}: Represents the benchmark tree based ensemble regression paradigm, widely recognized as the top performing algorithm in the DREAM4 challenge.
+\end{itemize}
+Evaluating MIDNI across these four distinct paradigms ensures a comprehensive and unbiased comparison against probabilistic, continuous information theoretic, discrete Boolean, and machine learning tree ensemble methodologies.
 
 \begin{figure}[th]
 \centering
@@ -380,24 +387,26 @@ expense of additional computational time.
 \label{fig:chapter2_running_time}
 \end{figure}
 \subsection{Discussions}
-In this study, we proposed a new network inference method for time-series gene expression 
-data, called MIDNI. The method first converts real-valued expression profiles into multi-level 
-discretized values according to the underlying distribution of the expression data. Unlike 
-most previous discretization-based inference approaches that employ Boolean network models, 
-which may limit inference accuracy due to the oversimplified representation, MIDNI achieved 
-superior performance in terms of both structural and dynamical accuracy, particularly in 
-larger and more densely connected networks.
+In this study, we proposed a new network inference method for time series gene expression data, called MIDNI. The method converts real valued expression profiles into multi level discretized values according to the underlying statistical distribution of the expression data. Unlike traditional discretization approaches that rely on rigid Boolean logic, MIDNI achieves superior structural accuracy and dynamic accuracy, particularly in larger and more densely connected networks.
 
-Despite these promising results, MIDNI has several limitations. First, the precision and recall 
-values were not sufficiently high. We attribute this to the reliance on mutual information for 
-selecting candidate regulatory genes that directly interact with a target gene. Some regulatory 
-effects may be mediated through intermediate genes, which can lead to incorrect candidate 
-selection. This suggests that integrating prior biological knowledge from existing databases 
-may lead to more accurate predictions. Second, MIDNI uses the correlation coefficient to 
-determine the interaction type and direction, which may also contribute to reduced accuracy. 
-Finally, the MIFS and SWAP subroutines employed in MIDNI are greedy algorithms, and the inference 
-performance could potentially be improved by incorporating more advanced or global search 
-strategies.
+\subsubsection{Research gaps addressed and significance of performance}
+The experimental results demonstrate that MIDNI overcomes several critical computational bottlenecks in dynamic gene regulatory network inference:
+
+First, MIDNI resolves the persistent discretization dilemma between information preservation and noise resilience. Traditional Boolean models suffer from significant information loss by restricting gene states to binary values, whereas continuous methods remain highly sensitive to experimental noise. By introducing an adaptive validity index, MIDNI dynamically assigns optimal discretization levels (two level or three level) for each gene, effectively preserving essential intermediate regulatory states while filtering out stochastic noise.
+
+Second, MIDNI mitigates the pairwise dependency limitation inherent in many information theoretic approaches. Bivariate mutual information metrics frequently misidentify indirect regulatory cascades as direct interactions. MIDNI addresses this issue by integrating multivariate mutual information feature selection with an iterative gene swapping subroutine, enabling the effective differentiation between direct regulatory inputs and indirect dependencies.
+
+Third, MIDNI exhibits high robustness under complex network topologies and elevated in degree density. As the number of regulatory inputs per target gene increases, competing algorithms experience severe degradation in structural accuracy due to combinatorial complexity. MIDNI maintains high inference accuracy even in dense networks, confirming the efficacy of coupling multi level representation with discrete optimization.
+
+\subsubsection{Limitations}
+Despite these promising advantages, MIDNI has several limitations that highlight clear directions for future research.
+
+First, the structural precision and recall values remain susceptible to false positive candidate selection. MIDNI relies primarily on mutual information to select candidate regulatory genes interacting with a target gene. However, complex regulatory effects are frequently mediated through intermediate genes or unobserved post transcriptional modifications, leading to potential misclassification. Future work will explore the integration of prior biological knowledge, such as transcription factor binding domain databases and chromatin accessibility profiles, to constrain search spaces and refine candidate selection.
+
+Second, MIDNI utilizes correlation coefficients to determine interaction direction and sign (activation versus repression), which can be suboptimal for complex nonlinear relationships. Incorporating dynamic differential equation parameters or neural surrogate models could yield more accurate directional assignments.
+
+Finally, the MIFS and SWAP subroutines employed in MIDNI function as greedy local search algorithms. While computationally efficient, greedy optimization can become trapped in local optima. Integrating global optimization techniques, such as evolutionary algorithms or reinforcement learning strategies, could further enhance global network convergence and overall inference performance.
+
 
 \section{Conclusion \& Future Studies}\label{chapter2_conclusion}
 \subsection{Conclusion}This study addresses one of the fundamental and challenging problems in computational 

@@ -1,0 +1,88 @@
+%----------------------------------------------------------------------------------------
+% TITLE PAGE
+%----------------------------------------------------------------------------------------
+\clearpage
+\newgeometry{
+    left=4cm,
+    right=4cm,
+    top=6cm,
+    bottom=4cm,
+    bindingoffset=0cm
+}
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+\begingroup
+% Override the thesis-wide spacing on this page.
+\linespread{1}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}
+
+\noindent
+\vbox to \textheight{%
+    \hsize=\textwidth
+
+    % Title: 16 pt, approximately 6 cm from the page top.
+    \vbox to 4cm{%
+        \hsize=\textwidth
+        \centering
+        \fontsize{15.8}{20}\selectfont
+        \textbf{Data Representation and Learning Strategies for Inferring Gene Regulatory Networks from Time-Series Gene Expression Data}\par
+        \vfil
+    }
+
+    \nointerlineskip
+
+    % Submission block: approximately 10 cm from the page top.
+    \vbox to \dimexpr\textheight-4cm\relax{%
+        \hsize=\textwidth
+        \centering
+
+        {\fontsize{14}{18}\selectfont
+        Supervisor: Yung Keun Kwon\par}
+
+        \vfill
+
+        {\fontsize{14}{18}\selectfont
+        A Dissertation\par}
+
+        \vfill
+
+        {\fontsize{12}{18}\selectfont
+        Submitted to\par
+        the Graduate School of the University of Ulsan\par
+        in Partial Fulfillment of the Requirements\par
+        for the Degree of\par}
+
+        \vfill
+
+        {\fontsize{12}{18}\selectfont
+        \textbf{Doctor of Philosophy}\par}
+
+        \vfill
+
+        {\fontsize{12}{16}\selectfont
+        by\par}
+
+        \vfill
+
+        {\fontsize{14}{18}\selectfont
+        \textbf{CAO TUAN ANH}\par}
+
+        \vfill
+        \vfill
+
+        {\fontsize{14}{18}\selectfont
+        Department of\par
+        Electrical, Electronic and Computer Engineering\par
+        University of Ulsan, Korea\par
+        December 2026\par}
+    }
+}
+\par
+\endgroup
+
+\end{titlepage}
+\restoregeometry

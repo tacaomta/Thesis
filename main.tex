@@ -55,6 +55,7 @@ headsepline, % Uncomment to get a line under the header
 
 \usepackage{algorithm}
 \usepackage{algpseudocode}
+\usepackage{pdfpages}
 
 %backend=biber
 \usepackage[backend=biber,style=authoryear,natbib=true]{biblatex} % Use the bibtex backend with the authoryear citation style (which resembles APA)
@@ -152,6 +153,12 @@ of the University of Ulsan
 \end{center}
 \end{titlepage}
 
+\include{Chapters/Cover}
+\cleardoublepage
+\include{Chapters/Title}
+\cleardoublepage
+\include{Chapters/Approval}
+\cleardoublepage
 %----------------------------------------------------------------------------------------
 %	DECLARATION PAGE
 %----------------------------------------------------------------------------------------
